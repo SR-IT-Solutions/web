@@ -163,7 +163,7 @@ export const servicePages = [
       "Used, refurbished, and business-ready desktops for home, office, and everyday work, plus compact mini PCs and workstations. Each machine is tested before it goes on the shelf at our store in Arekere.",
     whatsappText:
       "Hello SR IT Solutions, I’m looking for a desktop or mini PC. What I need it for: ",
-    categories: ["Computers", "Mini PCs", "Workstation", "Monitor"],
+    categories: ["Computers", "CPU", "All in One PC", "Mini PCs", "Workstation", "Monitor"],
     stockTitle: "Desktops, mini PCs and monitors in stock",
     offersTitle: "What we supply",
     offers: [

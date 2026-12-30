@@ -3,6 +3,8 @@ export const CATEGORIES = [
   "Laptop",
   "Workstation",
   "Computers",
+  "CPU",
+  "All in One PC",
   "Monitor",
   "TV",
   "CCTV",
